@@ -1,0 +1,8 @@
+aws_region          = "ap-southeast-1"
+project_name        = "school-wordpress"
+vpc_cidr            = "10.0.0.0/16"
+db_name             = "wordpressdb"
+db_username         = "admin"
+db_password         = "StrongPassword123!"
+acm_certificate_arn = "arn:aws:acm:ap-southeast-1:123456789012:certificate/your-cert-id"
+wordpress_ami_id    = "ami-0abcdef1234567890"
